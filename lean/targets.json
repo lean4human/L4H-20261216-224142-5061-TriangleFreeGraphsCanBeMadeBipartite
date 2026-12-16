@@ -9,5 +9,33 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261216-224142-5061-TriangleFreeGraphsCanBeMadeBipartite",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "state": "preparing",
+      "target_digest": "a4b964834f4244dc53cbb7c68b15bf8fa8fff84786e18260369df8a01d6664cc",
+      "source": {
+        "revision": "154df2fd3d601c35348d087ef8cab74f7fa5d562",
+        "path": "README.md",
+        "sha256": "0a83cb93025df3049b7d1b24bd82cb803e7258d631808802a427b61f36c8353b",
+        "authors": [
+          "Paul Erdős"
+        ],
+        "locator": "Item 2, pp. 97–98, beginning “Is it true that every graph” and continuing at the top of p. 98.",
+        "prior_credit": "Paul Erdős posed the question in the 1971 proceedings. Erdős, Faudree, Pach and Spencer gave partial upper bounds in Theorems 1 and 2 of their 1988 paper."
+      },
+      "reading": {
+        "en": {
+          "statement": "For every natural number $n$, can every triangle-free simple graph on $5n$ vertices be made bipartite by deleting at most $n^2$ edges?",
+          "title": "Erdős’s conjecture on making triangle-free graphs bipartite",
+          "value": "The proposed bound would give the worst-case number of edge deletions needed to make a triangle-free graph of this order bipartite. The balanced blow-up of the five-cycle attains the proposed bound."
+        },
+        "zh": {
+          "statement": "对每个自然数 $n$，任意有 $5n$ 个顶点的无三角形简单图，能否通过删除至多 $n^2$ 条边变成二分图？",
+          "title": "Erdős 关于无三角形图删边变成二分图的猜想",
+          "value": "这项猜想若成立，就给出了将这一顶点数的无三角形图变成二分图所需删边数的最坏情形。五边形的等规模吹胀图恰好达到这个上界。"
+        }
+      }
+    }
+  }
 }

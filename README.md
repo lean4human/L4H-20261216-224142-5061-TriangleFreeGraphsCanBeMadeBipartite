@@ -1,3 +1,19 @@
+# Erdős’s conjecture on making triangle-free graphs bipartite
+
+## Original statement
+
+For every natural number $n$, can every triangle-free simple graph on $5n$ vertices be made bipartite by deleting at most $n^2$ edges?
+
+## Source or original work
+
+Paul Erdős, Some Unsolved Problems in Graph Theory and Combinatorial Analysis (1971), item 2, pp. 97–98.
+
+## Definitions and assumptions
+
+The graph is finite, undirected, and simple. It has exactly $5n$ vertices and contains no triangle. Edge deletion retains all vertices.
+
+[Portal preparation and Lean input](lean/preparation/portal-publication/README.md)
+
 # Lean4Human Proof Workspace
 
 **English** · [简体中文](#简体中文)
